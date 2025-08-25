@@ -702,7 +702,7 @@ section .card-content {
   transform: scale(1.1);
   /* font-size: 1.6rem; */
   transition: 300ms;
-  color: red;
+  color: #1400ff;;
   /* scale: 200%; */
 }
 .smallicons {
